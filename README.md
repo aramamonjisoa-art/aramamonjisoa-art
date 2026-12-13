@@ -2,8 +2,7 @@
 
 **Product Builder IA & no-code · En formation Cheffe de Projet Digital, IA & No-Code chez OREEGAMI**
 
-Ingénieure d'études titulaire d'un Master Biologie végétale, j'ai passé 3,5 ans (2021-2025) à piloter des projets de recherche à l'INRAE et à l'IRD : construire des protocoles, les tester, puis les améliorer.
-J'applique désormais cette méthode scientifique à la construction d'outils IA et no-code : automatisations, applications et agents IA.
+Titulaire d'un Master (Bac+5) Scientifique, j'ai passé plus de 3 ans dans la recherche, à construire des protocoles, les tester et les améliorer pour répondre à des questions scientifiques. Aujourd'hui, j'applique cette méthode pour répondre à de réels besoins humains. Je construis des outils IA et no-code : automatisations, applications et agents IA.
 
 📍 Paris / Île-de-France · 🎓 **Disponible en alternance (12 mois) dès le 25 janvier 2027**
 
