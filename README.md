@@ -17,7 +17,7 @@ Titulaire d'un Master (Bac+5) Scientifique, j'ai passé plus de 3 ans dans la re
 
 ## Projets
 
-- **Corne** · application de suivi de lectures · *projet personnel, V1 en ligne* [démo](https://corne-demo.vercel.app/)
+- **Corne** · application de suivi de lectures · *projet personnel, V1 en ligne* · [démo](https://corne-demo.vercel.app/)
 - **EarlySwell** · veille et création de contenu pour solopreneurs tech & IA · *projet d'école en équipe de 3, en cours*
 - **Vavou Réservations** · application de réservation pour un salon de coiffure · *projet d'école individuel, complété* · [démo](https://vavou-coiffure-puce.vercel.app/)
 - **Recherche d'alternance automatisée par agents Claude** · *projet personnel, en cours*
